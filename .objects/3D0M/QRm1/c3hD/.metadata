@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome RPA & Automation Case Studies  UiPath",
+  "Type": "Screen",
+  "Id": "c3hDllWNSk-D7nnev8UbYA",
+  "Reference": "6-k0r4bDJU6m87TUUA0GTQ/c3hDllWNSk-D7nnev8UbYA",
+  "ParentRef": "6-k0r4bDJU6m87TUUA0GTQ/QRm1re8aGkafMOO7u4oP3Q",
+  "Created": "2025-08-26T02:49:19.9699807Z",
+  "Updated": "2025-08-26T02:49:19.9699807Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome MoE, National Institute Ranking Framework (NIRF)",
+  "Type": "App",
+  "Id": "3SQi9x7Bw0CrmUIm2eldBw",
+  "Reference": "6-k0r4bDJU6m87TUUA0GTQ/3SQi9x7Bw0CrmUIm2eldBw",
+  "Created": "2025-08-26T03:29:13.1422239Z",
+  "Updated": "2025-08-26T03:29:13.1422239Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome MoE, National Institute Ranking Framew",
+  "Type": "Screen",
+  "Id": "xFmHvB8dQUKqUEB_ylPRgw",
+  "Reference": "6-k0r4bDJU6m87TUUA0GTQ/xFmHvB8dQUKqUEB_ylPRgw",
+  "ParentRef": "6-k0r4bDJU6m87TUUA0GTQ/Lc5igTqNaE-Q5b9PaeBqtg",
+  "Created": "2025-08-26T03:29:13.2601945Z",
+  "Updated": "2025-08-26T03:29:13.2601945Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
